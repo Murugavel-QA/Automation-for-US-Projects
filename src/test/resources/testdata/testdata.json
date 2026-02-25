@@ -1,0 +1,17 @@
+{
+  "testData": {
+    "validUser": {
+      "username": "testuser@example.com",
+      "password": "Test@123"
+    },
+    "invalidUser": {
+      "username": "invalid@example.com",
+      "password": "Wrong@123"
+    }
+  },
+  "searchTerms": [
+    "automation",
+    "testing",
+    "selenium"
+  ]
+}

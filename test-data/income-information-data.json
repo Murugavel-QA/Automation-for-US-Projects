@@ -1,0 +1,64 @@
+{
+  "IncomeDetails": {
+    "IncomeData1": {
+      "incomeDes1": "ZARA",
+      "amount1": "100.00",
+      "amountD": "1.20",
+      "amountW": "25.55",
+      "amountETW": "3.55",
+      "amountM": "11.75",
+      "payFrequency1": "Annual",
+      "payFrequencyD": "Daily",
+      "payFrequencyW": "Weekly",
+      "payFrequencyETW": "Every Two Weeks",
+      "payFrequencyM": "Monthly",
+      "annualizedIncome1": "100.00",
+      "annualizedIncomeD": "438.00",
+      "annualizedIncomeW": "1338.60",
+      "annualizedIncomeETW": "92.30",
+      "annualizedIncomeM": "141.00",
+      "comments1": "Verify the Income is displaying correct"
+    },
+    "IncomeData2": {
+      "incomeDes2": "TREWQ",
+      "amount2": "1.20",
+      "payFrequency2": "Daily",
+      "annualizedIncome2": "438.00",
+      "comments2": "Verify the Annual Income2 value",
+      "incomeDes2U": "Update Income",
+      "amount2U": "10.20",
+      "payFrequency2U": "One Time",
+      "annualizedIncome2U": "10.20",
+      "comments2U": "Verify the Updated Annual Income2 value"
+    },
+    "IncomeData3": {
+      "incomeDes3": "TREWQ",
+      "amount3": "12.00",
+      "payFrequency3": "Hourly",
+      "averageHrsPerWeek": "1",
+      "annualizedIncome3": "0.00",
+      "comments3": "Verify the Annual Income3 value"
+    },
+    "IncomeData4": {
+      "incomeDes4": "IncomeFour",
+      "amount4": "25.55",
+      "payFrequency4": "Weekly",
+      "annualizedIncome4": "1,328.60",
+      "comments4": "Verify the Annual Income2 value"
+    },
+    "IncomeData5": {
+      "incomeDes5": "IncomeFive",
+      "amount5": "3.55",
+      "payFrequency5": "Every Two Weeks",
+      "annualizedIncome5": "92.30",
+      "comments5": "Verify the Annual Income2 value"
+    },
+    "IncomeData6": {
+      "incomeDes6": "IncomeSix",
+      "amount6": "11.75",
+      "payFrequency6": "Monthly",
+      "annualizedIncome6": "141.00",
+      "comments6": "Verify the Annual Income6 value"
+    }
+  }
+}

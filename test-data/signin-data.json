@@ -1,0 +1,20 @@
+{
+    "SignInData": {
+        "config": {
+            "url": "http://192.168.0.151:8095/laps",
+            "title": ""
+        },
+        "submitter": {
+            "userName": "swathisub",
+            "passWord": "laps"
+        },
+        "approver": {
+            "userName": "swathiapp",
+            "passWord": "laps"
+        },
+        "fhlbuser": {
+            "userName": "fhlbtll",
+            "passWord": "laps"
+        }
+    }
+}

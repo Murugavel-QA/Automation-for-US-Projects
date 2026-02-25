@@ -1,0 +1,38 @@
+{
+    "PropertyInformation": {
+        "PurchaseDetails": {
+            "propertyType": "Single Family",
+            "purchasePrice": "1500.77",
+            "appraisedValue": "1250.33",
+            "expectedClosingDate": "10/27/2025"
+        },
+        "PropertyDetails": {
+            "street": "Cannady Street",
+            "suiteNo": "156",
+            "city": "Mexico",
+            "state": "CA",
+            "county": "Alameda County",
+            "zip1": "45678",
+            "zip2": "2345",
+            "census": "4002.00"
+        },
+        "AdditionalInfo": {
+            "firstTimeHomeBuyer": true,
+            "memberOwnedProperty": false,
+            "propertyLocatedInRuralArea": false,
+            "singleFamilyStructure": false,
+            "manufacturedHome": false,
+            "newConstruction": false,
+            "governmentAgency": false
+        },
+        "UpdateAdditionalInfo": {
+            "firstTimeHomeBuyer": true,
+            "memberOwnedProperty": true,
+            "propertyLocatedInRuralArea": true,
+            "singleFamilyStructure": true,
+            "manufacturedHome": true,
+            "newConstruction": true,
+            "governmentAgency": false
+        }
+    }
+}

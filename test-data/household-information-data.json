@@ -1,0 +1,41 @@
+{
+    "HouseHoldData": {
+        "houseHoldData1": {
+            "prefix": "Mr.",
+            "firstName": "Stephan",
+            "middleInitial": "Z",
+            "lastName": "JoHVS",
+            "suffix": "Jr",
+            "borrowerType": "Borrower",
+            "relationtoBorrower": "Self",
+            "hasIncome": true,
+            "veteran": true,
+            "isAdult": true,
+            "isStudent": false
+        },
+        "houseHoldData2": {
+            "prefix": "Mr.",
+            "firstName": "Mois",
+            "middleInitial": "S",
+            "lastName": "Sans",
+            "suffix": "Jr",
+            "borrowerType": "Household Member",
+            "relationtoBorrower": "Father",
+            "hasIncome": true,
+            "isAdult": true,
+            "isStudent": false
+        },
+        "houseHoldData2Updated": {
+            "prefix": "Ms.",
+            "firstName": "Lfllsy",
+            "middleInitial": "C",
+            "lastName": "Sfssson",
+            "suffix": "Sr.",
+            "borrowerType": "Household Member",
+            "relationtoBorrower": "Spouse",
+            "hasIncome": true,
+            "isAdult": true,
+            "isStudent": false
+        }
+    }
+} 

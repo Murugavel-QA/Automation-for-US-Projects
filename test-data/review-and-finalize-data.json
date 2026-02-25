@@ -1,0 +1,50 @@
+{
+    "TaskInformation": {
+        "taskUpdateData1": {
+            "commentsOne": "Task 1 - Application Approved",
+            "commentsTwo": "Verify the Application Inatke new comments for second -Task1",
+            "commentsThree": "Verify the Application Inatke new comments for Third-Task1",
+            "commentsFour": "Verify the Application Inatke new comments for Fourth-Task1",
+            "statusOne": "CO",
+            "statusTwo": "CO",
+            "statusThree": "CO",
+            "statusFour": "CO"
+        },
+
+        "taskUpdateData2": {
+            "commentsOne": "Task 2 - Application Approved",
+            "commentsTwo": "Verify the Application Inatke new comments for second -Task2",
+            "commentsThree": "Verify the Application Inatke new comments for Third-Task2",
+            "commentsFour": "Verify the Application Inatke new comments for Fourth-Task2",
+            "statusOne": "CO",
+            "statusTwo": "CO",
+            "statusThree": "CO",
+            "statusFour": "CO"
+        },
+
+        "taskUpdateData3": {
+            "commentsOne": "Task 3 - Application Approved",
+            "commentsTwo": "Verify the Application Inatke new comments for second -Task3",
+            "statusOne": "CO",
+            "statusTwo": "CO"
+        },
+
+        "taskUpdateData4": {
+            "commentsOne": "Task 4 - Application Approved",
+            "commentsTwo": "Verify the Application Inatke new comments for second -Task4",
+            "statusOne": "CO",
+            "statusTwo": "CO"
+        },
+        
+        "taskUpdateData5": {
+            "commentsOne": "Task 5 - Application Approved",
+            "commentsTwo": "Verify the Application Inatke new comments for second -Task5",
+            "statusOne": "CO",
+            "statusTwo": "CO"
+        },
+
+        "approveRemarks": {
+            "approveRemarks" : "Verify the Application Intake has been approved"
+        }
+    }
+}

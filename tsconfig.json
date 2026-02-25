@@ -1,0 +1,38 @@
+{
+    "compilerOptions": {
+      "target": "esnext",
+      "module": "commonjs",
+      "strict": true,
+      "esModuleInterop": true,
+      "resolveJsonModule": true,
+      "skipLibCheck": true,
+      "forceConsistentCasingInFileNames": true,
+      "outDir": "dist",
+      "baseUrl": ".",
+      "paths": {
+        "@pages/*": ["pages/*"],
+        "@steps/*": ["steps/*"],
+        "@data/*": ["test-data/*"],
+        "@data-utils/*": ["data-utils/*"],
+        "@test-data-excel/*": ["test-data-excel/*"]
+      }
+    },
+    "include": [
+      "tests",
+      "steps",
+      "pages",
+      "test-data",
+      "data-utils",
+      "test-data-excel",
+      "playwright.config.ts",
+      "json.d.ts",
+      "**/*.json"
+    ],
+    "exclude": [
+      "node_modules",
+      "test-results",
+      "playwright-report",
+      "dist"
+    ]
+  }
+  

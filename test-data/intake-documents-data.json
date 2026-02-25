@@ -1,0 +1,19 @@
+{
+    "IntakeDocuments1": {
+        "attachFile1": "Uploadfiles\\doc1.pdf",
+        "attachFile2": "Uploadfiles\\doc2.pdf",
+        "attachFile3": "Uploadfiles\\Doc3.docx",
+        "attachFile4": "Uploadfiles\\Doc4.docx"
+    },
+    "DeleteDocuments1": {
+        "attachDoc1": "Uploadfiles\\Deletedocc1.pdf",
+        "attachDoc2": "Uploadfiles\\Deletedocc2.pdf",
+        "attachDoc3": "Uploadfiles\\Deletedocc3.pdf",
+        "attachDoc4": "Uploadfiles\\Deletedocc4.pdf"
+    },
+    "DocumentStatus": { 
+        "DocAccepted": "Accepted",
+        "DocRejected": "Rejected"
+    }
+
+}

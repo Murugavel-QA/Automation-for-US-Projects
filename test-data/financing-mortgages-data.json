@@ -1,0 +1,46 @@
+{
+    "MortgageData1": {
+        "mortgageLender": "TREWQ",
+        "type": "Conventional",
+        "rate": "12.070",
+        "term": "12",
+        "deferredLoan": "No",
+        "amount": "150.00",
+        "fixedOrAdjustable": "Adjustable",
+        "aPR": "33",
+        "forgivable": "No",
+        "amortization": "120"
+    },
+    "MortgageData2": {
+        "mortgageLender": "QWERTY",
+        "type": "USDA",
+        "rate": "11.050",
+        "term": "10",
+        "deferredLoan": "Yes",
+        "amount": "450.00",
+        "fixedOrAdjustable": "Fixed",
+        "aPR": "1",
+        "forgivable": "No",
+        "amortization": "12"
+    },
+    "UpdateMortgageData": {
+        "mortgageLender": "SARA CONS",
+        "type": "FHA",
+        "rate": "2",
+        "term": "11",
+        "deferredLoan": "No",
+        "amount": "500.00",
+        "fixedOrAdjustable": "Fixed",
+        "aPR": "2",
+        "forgivable": "Yes",
+        "amortization": "5"
+    },
+    "FinancingMortgageData": {
+        "totalClosing": "150.50",
+        "homebuyerContribution": "500.00",
+        "sellerContribution": "600.00",
+        "sellerContributionU": "500.00",
+        "requestedAmount": "51.27",
+        "variance": "0.00"
+    }
+}
